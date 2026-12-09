@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#111321">
+<title>Avery Hu. · 人生漫游</title><meta name="description" content="沿着时间流，和 Avery 一起穿过港大山城、互联网园区、上海 AI 岸线和独立片场，点开沿途的个人经历。">
+<link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./studio-gallery.css">
+</head>
+<body>
+<div id="atlas" data-camera="map">
+  <main id="viewport" aria-label="Avery 的人生群岛。点击物件查看经历，点击地面行走">
+    <div id="mapBackdrop" aria-hidden="true"></div><div id="mapStill"></div><div id="mapWorld"></div>
+  </main>
+  <div class="screen-shade" aria-hidden="true"></div>
+  <header>
+    <a class="brand" href="#hku" aria-label="Avery Hu，回到港岛">Avery Hu<span>.</span></a><span class="brand-rule" aria-hidden="true"></span><span class="edition">人生漫游</span>
+    <div class="tools"><button class="dossier" id="open-chart"><i class="ico-map" aria-hidden="true"></i>航线图</button><button class="dossier" id="summary"><i class="ico-sheet" aria-hidden="true"></i><span>履历</span></button></div>
+  </header>
+  <article id="chapter" aria-live="polite">
+    <div class="location"><i aria-hidden="true"></i><span id="period" title="年份为约数"></span><span class="sep">/</span><span id="place"></span></div>
+    <h1 id="display-title" lang="en">Hong Kong</h1>
+    <div class="chap-meta"><h2 id="chapter-title">港岛求学</h2><span class="meta-line"></span><span id="count"></span></div>
+    <p id="studio-cue" hidden></p>
+  </article>
+  <div id="map-tools"><button id="zoom-out" aria-label="缩小星图">−</button><button id="home-view" aria-label="复位星图视角">◎</button><button id="zoom-in" aria-label="放大星图">＋</button></div>
+  <div id="tip" role="presentation" hidden></div>
+  <div id="leader" aria-hidden="true" hidden></div><div id="anchor-dot" aria-hidden="true" hidden></div>
+  <aside id="note" aria-label="物件故事" aria-live="polite" hidden>
+    <div class="note-head"><span id="category"></span><button id="close-note" aria-label="关闭物件故事">×</button></div>
+    <h2 id="object-title"></h2><p id="copy"></p><div class="response"><i aria-hidden="true"></i><span id="fx-label"></span></div>
+  </aside>
+  <div id="focus-objects" aria-label="场景中的互动物件"></div>
+  <footer>
+    <nav aria-label="人生时间线" id="route">
+      <button data-stop="0" aria-current="step"><span>2020–24</span><b>港岛求学</b></button>
+      <button data-stop="1"><span>2022–25</span><b>互联网产品</b></button>
+      <button data-stop="2"><span>2025–26</span><b>企业 AI</b></button>
+      <button data-stop="3"><span>2026–今</span><b>独立创作</b></button>
+    </nav>
+    <div class="bottom-right"><span id="hint">点物件探索 · 点地面行走</span><button id="tour" aria-pressed="false"><i aria-hidden="true"></i><span>漫游</span></button></div>
+  </footer>
+</div>
+<dialog id="sheet" aria-labelledby="sheet-title"><div class="sheet-content"><button id="close-sheet" aria-label="关闭履历">×</button><p class="sheet-kicker">个人履历</p><h2 id="sheet-title">Avery 胡同学</h2><p class="sheet-lead">港大电子工程毕业，从产品经理走到镜头前。现在，我自己开发产品，也在四个平台分享 AI 实践。</p><ol id="entries"></ol><p class="date-note">年份为回顾用的约数。互联网实习与在港大读书的时间有重叠。</p><a class="project" href="https://github.com/AverrryHu/avery-motion-atlas" target="_blank" rel="noopener noreferrer">查看作品 · AI 视频风格库 ↗</a></div></dialog>
+<dialog id="chart" aria-labelledby="chart-title"><div class="chart-head"><div><p class="sheet-kicker">Avery Hu.</p><h2 id="chart-title">群岛航线</h2></div><button id="close-chart" aria-label="关闭航线图">×</button></div><div id="chart-field"><canvas aria-hidden="true" id="chart-flow"></canvas></div><p class="chart-foot">点一座岛，穿上宇航服出发 <span>年份为约数</span></p></dialog>
+<noscript>请启用 JavaScript，探索 Avery 的人生漫游。</noscript>
+<script type="module" src="./app.js"></script>
+</body></html>

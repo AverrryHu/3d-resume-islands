@@ -1,0 +1,7 @@
+* text=auto
+*.webp binary
+*.png binary
+*.jpg binary
+*.gif binary
+src/three*.js linguist-vendored
+dist/** linguist-generated -whitespace
