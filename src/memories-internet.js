@@ -1,12 +1,12 @@
 export const memoriesInternet = [
   {
     id: 'passes', name: '三张工牌', category: '两段实习 · 一份全职',
-    copy: '字节跳动和快手的两张牌写着「产品实习」，阿里这张写的是「校招入职」。我把这三段经历挂在同一个转架上。再点一次，翻到下一张。',
+    copy: '两张实习工牌，一张来自快手搜索广告团队，一张来自字节跳动广告体验团队。第三张是我在 2024 年通过校招入职阿里国际的工牌，岗位是 AI 数据产品经理。',
     p:[-5.69,1.24,3.48], fxLabel: '转架翻过一面，下一张工牌落位'
   },
   {
-    id: 'prototype', name: '掌上原型台', category: '产品经理 · 交互原型',
-    copy: '我把产品工作里很熟悉的一个问题摆在这里：用户点下去，下一步会发生什么？左边是一份小小的影像目录，右边是手机原型。点台面，试试从目录到详情，再回到目录。',
+    id: 'prototype', name: '掌上原型台', category: '阿里国际 · 交互示意',
+    copy: '我还负责优化全球消费者资产平台的首页、标签地图和人群圈选。比如，同事离职时，谁来管理之前圈选的人群？为此，我给平台加了权限转交功能。',
     p:[5.73,1.20,3.29], fxLabel: '控制键压下，手机切换页面'
   }
 ];
@@ -52,9 +52,9 @@ export function buildInternetMemories(k) {
   }
 
   const stations=[
-    {org:'字节跳动',role:'产品实习',en:'BYTEDANCE',color:0x63dfda,hex:'#72e7e2'},
-    {org:'快手',role:'产品实习',en:'KUAISHOU',color:0xf27352,hex:'#ff8769'},
-    {org:'阿里巴巴',role:'校招入职',en:'ALIBABA',color:0xf6ae60,hex:'#ffc27f'}
+    {org:'字节跳动',role:'广告体验 · 实习',en:'BYTEDANCE',color:0x63dfda,hex:'#72e7e2'},
+    {org:'快手',role:'搜索广告 · 实习',en:'KUAISHOU',color:0xf27352,hex:'#ff8769'},
+    {org:'阿里国际',role:'AI 数据产品 · 校招',en:'AIDC',color:0xf6ae60,hex:'#ffc27f'}
   ];
   const badgeStand=group(root,'Triptych badge turnstile',-5.82,.15,3.25);badgeStand.scale.setScalar(.73);
   badgeStand.rotation.y=.41; k.hit('passes',badgeStand);

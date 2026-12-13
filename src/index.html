@@ -16,7 +16,7 @@
     <div class="tools"><button class="dossier" id="open-chart"><i class="ico-map" aria-hidden="true"></i>航线图</button><button class="dossier" id="summary"><i class="ico-sheet" aria-hidden="true"></i><span>履历</span></button></div>
   </header>
   <article id="chapter" aria-live="polite">
-    <div class="location"><i aria-hidden="true"></i><span id="period" title="年份为约数"></span><span class="sep">/</span><span id="place"></span></div>
+    <div class="location"><i aria-hidden="true"></i><span id="period"></span><span class="sep">/</span><span id="place"></span></div>
     <h1 id="display-title" lang="en">Hong Kong</h1>
     <div class="chap-meta"><h2 id="chapter-title">港岛求学</h2><span class="meta-line"></span><span id="count"></span></div>
     <p id="studio-cue" hidden></p>
@@ -31,16 +31,16 @@
   <div id="focus-objects" aria-label="场景中的互动物件"></div>
   <footer>
     <nav aria-label="人生时间线" id="route">
-      <button data-stop="0" aria-current="step"><span>2020–24</span><b>港岛求学</b></button>
-      <button data-stop="1"><span>2022–25</span><b>互联网产品</b></button>
+      <button data-stop="0" aria-current="step"><span>2022–24</span><b>港岛求学</b></button>
+      <button data-stop="1"><span>2023–24</span><b>互联网产品</b></button>
       <button data-stop="2"><span>2025–26</span><b>企业 AI</b></button>
       <button data-stop="3"><span>2026–今</span><b>独立创作</b></button>
     </nav>
     <div class="bottom-right"><span id="hint">点物件探索 · 点地面行走</span><button id="tour" aria-pressed="false"><i aria-hidden="true"></i><span>漫游</span></button></div>
   </footer>
 </div>
-<dialog id="sheet" aria-labelledby="sheet-title"><div class="sheet-content"><button id="close-sheet" aria-label="关闭履历">×</button><p class="sheet-kicker">个人履历</p><h2 id="sheet-title">Avery 胡同学</h2><p class="sheet-lead">港大电子工程毕业，从产品经理走到镜头前。现在，我自己开发产品，也在四个平台分享 AI 实践。</p><ol id="entries"></ol><p class="date-note">年份为回顾用的约数。互联网实习与在港大读书的时间有重叠。</p><a class="project" href="https://github.com/AverrryHu/avery-motion-atlas" target="_blank" rel="noopener noreferrer">查看作品 · AI 视频风格库 ↗</a></div></dialog>
-<dialog id="chart" aria-labelledby="chart-title"><div class="chart-head"><div><p class="sheet-kicker">Avery Hu.</p><h2 id="chart-title">群岛航线</h2></div><button id="close-chart" aria-label="关闭航线图">×</button></div><div id="chart-field"><canvas aria-hidden="true" id="chart-flow"></canvas></div><p class="chart-foot">点一座岛，穿上宇航服出发 <span>年份为约数</span></p></dialog>
+<dialog id="sheet" aria-labelledby="sheet-title"><div class="sheet-content"><button id="close-sheet" aria-label="关闭履历">×</button><p class="sheet-kicker">个人履历</p><h2 id="sheet-title">Avery 胡同学</h2><p class="sheet-lead">我在北京航空航天大学读通信工程本科，后来去香港大学读硕士。做过广告和 AI 数据产品，现在独立开发，也在四个平台分享 AI 实践。</p><ol id="entries"></ol><p class="date-note">两段互联网实习都在港大读研期间，所以前两座岛的时间有重叠。</p><a class="project" href="https://github.com/AverrryHu/avery-motion-atlas" target="_blank" rel="noopener noreferrer">查看作品 · AI 视频风格库 ↗</a></div></dialog>
+<dialog id="chart" aria-labelledby="chart-title"><div class="chart-head"><div><p class="sheet-kicker">Avery Hu.</p><h2 id="chart-title">群岛航线</h2></div><button id="close-chart" aria-label="关闭航线图">×</button></div><div id="chart-field"><canvas aria-hidden="true" id="chart-flow"></canvas></div><p class="chart-foot">点一座岛，穿上宇航服出发 <span>读研与实习时间重叠</span></p></dialog>
 <noscript>请启用 JavaScript，探索 Avery 的人生漫游。</noscript>
 <script type="module" src="./app.js"></script>
 </body></html>
